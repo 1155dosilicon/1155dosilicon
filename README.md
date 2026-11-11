@@ -1,34 +1,28 @@
 <div align="center">
 
-  <a href="https://1155dosilicon.github.io/" title="Portal oficial 1155DOSILICON">
+  <a href="https://1155dosilicon.github.io/" title="Portal 1155DOSILICON">
     <img src="https://1155dosilicon.github.io/avatarupscaled-v2.webp" alt="1155DOSILICON" width="130" />
   </a>
 
   <h1>⚡ 1155DOSILICON</h1>
 
   <p>
-    <strong>IA agêntica · Engenharia de sistemas · Ferramentas de terminal · Baixa latência</strong>
+    <strong>Agentes de IA · Ferramentas de terminal · Desempenho no Windows e no Linux</strong>
   </p>
 
   <p>
-    Software open source para quem prioriza <strong>desempenho real, controle e eficiência</strong>.
+    Software open source, local e leve, para quem quer <strong>desempenho e controle</strong> sobre a própria máquina.
   </p>
 
   <p>
-    <a href="https://1155dosilicon.github.io/"><img src="https://img.shields.io/badge/PORTAL-1155dosilicon.github.io-00ff88?style=for-the-badge&logo=googlechrome&logoColor=07110d&labelColor=0d1117" alt="Portal oficial" /></a>
-    <a href="https://github.com/1155dosilicon?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIOS-Projetos_Ativos-161b22?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Repositórios" /></a>
+    <a href="https://1155dosilicon.github.io/"><img src="https://img.shields.io/badge/PORTAL-1155dosilicon.github.io-00ff88?style=for-the-badge&logo=googlechrome&logoColor=07110d&labelColor=0d1117" alt="Portal" /></a>
+    <a href="https://github.com/1155dosilicon?tab=repositories"><img src="https://img.shields.io/badge/REPOSITÓRIOS-todos_os_projetos-161b22?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Repositórios" /></a>
     <a href="https://youtube.com/@1155doSilicon"><img src="https://img.shields.io/badge/YOUTUBE-@1155doSilicon-ff0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube" /></a>
   </p>
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2800&pause=900&color=00FF88&center=true&vCenter=true&width=600&lines=Agentes+Aut%C3%B4nomos+de+IA+%26+Protocolo+MCP;Ferramentas+Standalone+e+TUI+para+Terminal;Otimiza%C3%A7%C3%B5es+de+Baixa+Lat%C3%AAncia+%26+Kernel;Temas+e+Customiza%C3%A7%C3%A3o+Desktop+Linux" alt="Áreas de foco" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2800&pause=900&color=00FF88&center=true&vCenter=true&width=600&lines=Agentes+de+IA+com+subagentes+e+MCP;Ferramentas+de+terminal+offline+e+port%C3%A1teis;Otimiza%C3%A7%C3%A3o+do+Windows+10%2F11;Monitores+de+CPU+e+GPU+para+GNOME" alt="Áreas de foco" />
   </p>
-
-  <sub>
-    <a href="#projetos">Projetos</a> ·
-    <a href="#stack">Stack</a> ·
-    <a href="#stats">Stats</a>
-  </sub>
 
 </div>
 
@@ -36,34 +30,35 @@
 
 ### ⚡ Sobre
 
-Desenvolvo ferramentas na interseção entre **IA agêntica** (harnesses CLI/TUI, MCP, subagentes), **performance** (tuning Windows/Linux, kernel, latência) e **terminal-first** (utilitários offline, executáveis portáteis) — software local, leve e transparente.
+Faço ferramentas em três frentes: **agentes de IA** (app de desktop e CLI com subagentes, MCP e worktrees), **terminal** (utilitários offline que viram um executável único) e **desempenho** (ajustes do Windows e monitores de hardware para o Linux). Tudo roda local, sem servidor e sem conta.
 
 ---
 
-<a id="projetos"></a>
 ### 🚀 Projetos
 
 | Projeto | O que é | Stack |
 | :--- | :--- | :--- |
-| 🌸 [SiliconFlower](https://github.com/1155dosilicon/siliconflower) | Harness CLI/TUI de agentes IA: 34 ferramentas nativas, subagentes, MCP, worktrees | TypeScript · Bun |
-| 📑 [MarkiiDown](https://github.com/1155dosilicon/markiidown) | Leitor/editor universal 100% offline para terminal, com TUI e export HTML | TypeScript · Bun |
-| ⚡ [Otimizador Windows](https://github.com/1155dosilicon/otimizador-windows) | Pós-instalação Win 10/11: 19 ajustes de desempenho e privacidade | PowerShell |
-| 📰 [LLMs vs Imprensa](https://github.com/1155dosilicon/llm-imprensa-2026) | Estudo reprodutível de viés político: 7 LLMs, protocolo A/B/C/D | Pesquisa aberta |
+| 🌸 [SiliconFlower](https://github.com/1155dosilicon/siliconflower) | Agente de IA para programar, como app de desktop ou no navegador: 30 ferramentas nativas, subagentes, MCP, Git worktrees. Windows e Linux | TypeScript · Bun · Electron |
+| 📑 [MarkiiDown](https://github.com/1155dosilicon/markiidown) | Leitor e editor de Markdown e código no terminal (TUI), 100% offline, com export HTML e `.exe` portátil | TypeScript · Bun |
+| ⚡ [Otimizador Windows](https://github.com/1155dosilicon/otimizador-windows) | Script pós-instalação do Windows 10/11: 19 ajustes de desempenho e privacidade, em `.exe` ou `.ps1` | PowerShell |
+| 🟥 [GPU Monitor GNOME](https://github.com/1155dosilicon/gpu-monitor-gnome) | Extensão do GNOME Shell: uso exato da GPU AMD via DRM fdinfo, VRAM, temperatura, clocks e energia | JavaScript · GJS |
+| 🟦 [CPU Monitor GNOME](https://github.com/1155dosilicon/cpu-monitor-gnome) | Extensão do GNOME Shell: uso por núcleo, frequência, temperatura, carga e top-5 processos | JavaScript · GJS |
+| 📰 [LLMs vs Imprensa](https://github.com/1155dosilicon/llm-imprensa-2026) | Estudo de caso reprodutível sobre viés político de LLMs e da imprensa no Brasil (2026). Arquivado | Pesquisa aberta |
 
-🌸 SiliconFlower tem [apresentação web](https://1155dosilicon.github.io/siliconflower.html) · 📰 o estudo tem [versão interativa](https://1155dosilicon.github.io/llm-imprensa.html) · 📦 [todos os repositórios](https://github.com/1155dosilicon?tab=repositories)
+🌸 [Página do SiliconFlower](https://1155dosilicon.github.io/siliconflower/) · 📥 [baixar a última versão](https://github.com/1155dosilicon/siliconflower/releases/latest) · 📰 [versão interativa do estudo](https://1155dosilicon.github.io/llm-imprensa.html)
 
 ---
 
-<a id="stack"></a>
 ### 🛠️ Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,rust,cs,c,py,powershell,bun,dotnet,arch,linux,git,html,css,js&theme=dark" alt="Linguagens e ferramentas" />
+  <img src="https://skillicons.dev/icons?i=ts,js,bun,nodejs,electron,py,powershell,bash,html,css&theme=dark" alt="Linguagens e runtimes" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=linux,arch,windows,git,github&theme=dark" alt="Sistemas e ferramentas" />
 </div>
 
 ---
 
-<a id="stats"></a>
 ### 📊 Stats
 
 <div align="center">
@@ -74,5 +69,5 @@ Desenvolvo ferramentas na interseção entre **IA agêntica** (harnesses CLI/TUI
 ---
 
 <div align="center">
-  <sub>Alta performance, autonomia e eficiência · Brasil 🇧🇷</sub>
+  <sub>Feito no Brasil 🇧🇷</sub>
 </div>
