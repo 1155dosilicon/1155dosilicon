@@ -43,6 +43,7 @@ Faço ferramentas em três frentes: **agentes de IA** (app de desktop e CLI com 
 | ⚡ [Otimizador Windows](https://github.com/1155dosilicon/otimizador-windows) | Script pós-instalação do Windows 10/11: 19 ajustes de desempenho e privacidade, em `.exe` ou `.ps1` | PowerShell |
 | 🟥 [GPU Monitor GNOME](https://github.com/1155dosilicon/gpu-monitor-gnome) | Extensão do GNOME Shell: uso exato da GPU AMD via DRM fdinfo, VRAM, temperatura, clocks e energia | JavaScript · GJS |
 | 🟦 [CPU Monitor GNOME](https://github.com/1155dosilicon/cpu-monitor-gnome) | Extensão do GNOME Shell: uso por núcleo, frequência, temperatura, carga e top-5 processos | JavaScript · GJS |
+| 🔧 [Radeon E9173](https://github.com/1155dosilicon/radeon-e9173) | VBIOS original e com overclock da Radeon E9173 (Polaris 12): GPU a 1315 MHz, memória a 1805 MHz, limite de 30 W | VBIOS |
 | 📰 [LLMs vs Imprensa](https://github.com/1155dosilicon/llm-imprensa-2026) | Estudo de caso reprodutível sobre viés político de LLMs e da imprensa no Brasil (2026). Arquivado | Pesquisa aberta |
 
 🌸 [Página do SiliconFlower](https://1155dosilicon.github.io/siliconflower/) · 📥 [baixar a última versão](https://github.com/1155dosilicon/siliconflower/releases/latest) · 📰 [versão interativa do estudo](https://1155dosilicon.github.io/llm-imprensa.html)
