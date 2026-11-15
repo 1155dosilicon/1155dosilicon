@@ -1,74 +1,94 @@
+<!-- Cabeçalho -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:0a6b4a,100:0d1117&height=190&section=header&text=1155DOSILICON&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=software%20open%20source%2C%20local%20e%20leve&descSize=18&descAlignY=58&animation=fadeIn" alt="1155DOSILICON" />
+
 <div align="center">
 
   <a href="https://1155dosilicon.github.io/" title="Portal 1155DOSILICON">
-    <img src="https://1155dosilicon.github.io/avatarupscaled-v2.webp" alt="1155DOSILICON" width="130" />
+    <img src="https://1155dosilicon.github.io/avatarupscaled-v2.webp" alt="Avatar" width="120" />
   </a>
 
-  <h1>⚡ 1155DOSILICON</h1>
+  <br />
 
-  <p>
-    <strong>Agentes de IA · Ferramentas de terminal · Desempenho no Windows e no Linux</strong>
-  </p>
-
-  <p>
-    Software open source, local e leve, para quem quer <strong>desempenho e controle</strong> sobre a própria máquina.
-  </p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=00FF88&center=true&vCenter=true&width=640&lines=Agentes+de+IA+com+subagentes+e+MCP;Monitores+de+sistema+leves+em+Rust+e+C;Ferramentas+de+terminal+offline+e+port%C3%A1teis;Otimiza%C3%A7%C3%A3o+do+Windows+10%2F11;Tudo+local%2C+sem+servidor+e+sem+conta" alt="Áreas de foco" />
 
   <p>
     <a href="https://1155dosilicon.github.io/"><img src="https://img.shields.io/badge/PORTAL-1155dosilicon.github.io-00ff88?style=for-the-badge&logo=googlechrome&logoColor=07110d&labelColor=0d1117" alt="Portal" /></a>
-    <a href="https://github.com/1155dosilicon?tab=repositories"><img src="https://img.shields.io/badge/REPOSITÓRIOS-todos_os_projetos-161b22?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Repositórios" /></a>
+    <a href="https://github.com/1155dosilicon?tab=followers"><img src="https://img.shields.io/github/followers/1155dosilicon?style=for-the-badge&logo=github&logoColor=white&label=SEGUIDORES&labelColor=0d1117&color=161b22" alt="Seguidores" /></a>
     <a href="https://youtube.com/@1155doSilicon"><img src="https://img.shields.io/badge/YOUTUBE-@1155doSilicon-ff0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube" /></a>
   </p>
 
-  <p>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2800&pause=900&color=00FF88&center=true&vCenter=true&width=600&lines=Agentes+de+IA+com+subagentes+e+MCP;Ferramentas+de+terminal+offline+e+port%C3%A1teis;Otimiza%C3%A7%C3%A3o+do+Windows+10%2F11;Monitores+de+CPU+e+GPU+para+GNOME" alt="Áreas de foco" />
-  </p>
-
 </div>
 
----
+<table align="center">
+  <tr>
+    <td align="center" width="33%"><h3>🤖</h3><b>Agentes de IA</b><br /><sub>App de desktop e CLI com subagentes, MCP e Git worktrees</sub></td>
+    <td align="center" width="33%"><h3>🖥️</h3><b>Terminal</b><br /><sub>Utilitários offline que viram um executável único</sub></td>
+    <td align="center" width="33%"><h3>⚡</h3><b>Desempenho</b><br /><sub>Monitores de hardware e ajustes para Windows e Linux</sub></td>
+  </tr>
+</table>
 
-### ⚡ Sobre
+<p align="center"><i>Tudo roda local, sem servidor e sem conta. Software para quem quer <b>desempenho e controle</b> sobre a própria máquina.</i></p>
 
-Faço ferramentas em três frentes: **agentes de IA** (app de desktop e CLI com subagentes, MCP e worktrees), **terminal** (utilitários offline que viram um executável único) e **desempenho** (ajustes do Windows e monitores de hardware para o Linux). Tudo roda local, sem servidor e sem conta.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" alt="" />
 
----
-
-### 🚀 Projetos
-
-| Projeto | O que é | Stack |
-| :--- | :--- | :--- |
-| 🌸 [SiliconFlower](https://github.com/1155dosilicon/siliconflower) | Agente de IA para programar, como app de desktop ou no navegador: 30 ferramentas nativas, subagentes, MCP, Git worktrees. Windows e Linux | TypeScript · Bun · Electron |
-| 📑 [MarkiiDown](https://github.com/1155dosilicon/markiidown) | Leitor e editor de Markdown e código no terminal (TUI), 100% offline, com export HTML e `.exe` portátil | TypeScript · Bun |
-| ⚡ [Otimizador Windows](https://github.com/1155dosilicon/otimizador-windows) | Script pós-instalação do Windows 10/11: 19 ajustes de desempenho e privacidade, em `.exe` ou `.ps1` | PowerShell |
-| 🟥 [GPU Monitor GNOME](https://github.com/1155dosilicon/gpu-monitor-gnome) | Extensão do GNOME Shell: uso exato da GPU AMD via DRM fdinfo, VRAM, temperatura, clocks e energia | JavaScript · GJS |
-| 🟦 [CPU Monitor GNOME](https://github.com/1155dosilicon/cpu-monitor-gnome) | Extensão do GNOME Shell: uso por núcleo, frequência, temperatura, carga e top-5 processos | JavaScript · GJS |
-| 🔧 [Radeon E9173](https://github.com/1155dosilicon/radeon-e9173) | VBIOS original e com overclock da Radeon E9173 (Polaris 12): GPU a 1315 MHz, memória a 1805 MHz, limite de 30 W | VBIOS |
-| 📰 [LLMs vs Imprensa](https://github.com/1155dosilicon/llm-imprensa-2026) | Estudo de caso reprodutível sobre viés político de LLMs e da imprensa no Brasil (2026). Arquivado | Pesquisa aberta |
-
-🌸 [Página do SiliconFlower](https://1155dosilicon.github.io/siliconflower/) · 📥 [baixar a última versão](https://github.com/1155dosilicon/siliconflower/releases/latest) · 📰 [versão interativa do estudo](https://1155dosilicon.github.io/llm-imprensa.html)
-
----
-
-### 🛠️ Stack
+<h2 align="center">🌸 Em destaque</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,bun,nodejs,electron,py,powershell,bash,html,css&theme=dark" alt="Linguagens e runtimes" />
+  <a href="https://1155dosilicon.github.io/siliconflower/"><img width="70%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=siliconflower" alt="SiliconFlower" /></a>
+  <br /><br />
+  <b>SiliconFlower</b>: agente de IA para programar, como app de desktop ou no navegador.<br />
+  30 ferramentas nativas, subagentes, MCP e Git worktrees, no Windows e no Linux.
+  <br /><br />
+  <a href="https://1155dosilicon.github.io/siliconflower/"><img src="https://img.shields.io/badge/CONHECER-página_do_projeto-00ff88?style=flat-square&labelColor=0d1117" alt="Página" /></a>
+  <a href="https://github.com/1155dosilicon/siliconflower/releases/latest"><img src="https://img.shields.io/github/v/release/1155dosilicon/siliconflower?style=flat-square&label=BAIXAR&labelColor=0d1117&color=00ff88" alt="Baixar" /></a>
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" alt="" />
+
+<h2 align="center">🚀 Projetos</h2>
+
+<h3 align="center">🖥️ Terminal</h3>
+<p align="center"><sub>Programas de terminal leves e portáteis</sub></p>
+<p align="center">
+  <a href="https://1155dosilicon.github.io/aerotop/"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=aerotop" alt="aerotop" /></a>
+  <a href="https://github.com/1155dosilicon/markiidown"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=markiidown" alt="markiidown" /></a>
+</p>
+
+<h3 align="center">📈 Monitores de hardware</h3>
+<p align="center"><sub>Uso, temperatura, clocks e energia de CPU e GPU AMD, no painel ou na bandeja</sub></p>
+<p align="center">
+  <a href="https://github.com/1155dosilicon/cpu-monitor-gnome"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=cpu-monitor-gnome" alt="cpu-monitor-gnome" /></a>
+  <a href="https://github.com/1155dosilicon/gpu-monitor-gnome"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=gpu-monitor-gnome" alt="gpu-monitor-gnome" /></a>
+</p>
+
+<h3 align="center">🪟 Windows e hardware</h3>
+<p align="center"><sub>Otimização do sistema, monitores na bandeja e BIOS de placa de vídeo</sub></p>
+<p align="center">
+  <a href="https://github.com/1155dosilicon/cpu-gpu-monitor-windows"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=cpu-gpu-monitor-windows" alt="cpu-gpu-monitor-windows" /></a>
+  <a href="https://github.com/1155dosilicon/otimizador-windows"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=otimizador-windows" alt="otimizador-windows" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/1155dosilicon/radeon-e9173"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=radeon-e9173" alt="radeon-e9173" /></a>
+  <a href="https://1155dosilicon.github.io/llm-imprensa.html"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=llm-imprensa-2026" alt="llm-imprensa-2026" /></a>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" alt="" />
+
+<h2 align="center">🛠️ Stack</h2>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=rust,c,ts,js,bun,nodejs,electron,py,powershell,bash&theme=dark&perline=10" alt="Linguagens e runtimes" />
   <br />
-  <img src="https://skillicons.dev/icons?i=linux,arch,windows,git,github&theme=dark" alt="Sistemas e ferramentas" />
+  <img src="https://skillicons.dev/icons?i=html,css,linux,arch,ubuntu,windows,git,github,vscode&theme=dark" alt="Sistemas e ferramentas" />
 </div>
 
----
-
-### 📊 Stats
+<h2 align="center">📊 Números</h2>
 
 <div align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=1155dosilicon&show_icons=true&theme=tokyonight&title_color=00ff88&icon_color=00ff88&bg_color=0d1117&border_color=161b22&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=1155dosilicon&layout=compact&theme=tokyonight&title_color=00ff88&bg_color=0d1117&border_color=161b22&langs_count=8&hide_border=true" alt="Linguagens mais usadas" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=1155dosilicon&show_icons=true&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=1155dosilicon&layout=compact&theme=tokyonight&title_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&langs_count=8&locale=pt-br" alt="Linguagens mais usadas" />
 </div>
 
----
-
-<div align="center">
-  <sub>Feito no Brasil 🇧🇷</sub>
-</div>
+<!-- Rodapé -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a6b4a,100:00ff88&height=110&section=footer&text=Feito%20no%20Brasil%20%F0%9F%87%A7%F0%9F%87%B7&fontSize=20&fontColor=ffffff&fontAlignY=68" alt="Feito no Brasil" />
