@@ -4,7 +4,6 @@
 <div align="center">
 
   <a href="https://1155dosilicon.github.io/" title="Portal 1155DOSILICON">
-    <img src="https://1155dosilicon.github.io/avatarupscaled-v2.webp" alt="Avatar" width="120" />
   </a>
 
   <br />
