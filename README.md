@@ -56,12 +56,12 @@
   <a href="https://github.com/1155dosilicon/markiidown"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=markiidown" alt="markiidown" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/1155dosilicon/roleta-rs"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=roleta-rs" alt="roleta-rs" /></a>
+  <a href="https://github.com/1155dosilicon/roleta"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=roleta" alt="roleta" /></a>
   <a href="https://github.com/1155dosilicon/recorta"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=recorta" alt="recorta" /></a>
 </p>
 
 <h3 align="center">🪟 Windows</h3>
-<p align="center"><sub>Monitores na bandeja e otimização do sistema</sub></p>
+<p align="center"><sub>Monitores na barra de tarefas e otimização do sistema</sub></p>
 <p align="center">
   <a href="https://github.com/1155dosilicon/windows-extensions"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=windows-extensions" alt="windows-extensions" /></a>
   <a href="https://github.com/1155dosilicon/otimizador-windows"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=otimizador-windows" alt="otimizador-windows" /></a>
@@ -71,20 +71,8 @@
 
 <table align="center">
   <tr>
-    <td>🐧 <a href="https://github.com/1155dosilicon/cpu-monitor-gnome"><b>cpu-monitor-gnome</b></a> · <a href="https://github.com/1155dosilicon/gpu-monitor-gnome"><b>gpu-monitor-gnome</b></a></td>
-    <td>Extensões do GNOME Shell: uso, temperatura e clocks de CPU e GPU AMD no painel</td>
-  </tr>
-  <tr>
-    <td>🧪 <a href="https://github.com/1155dosilicon/lxapplets"><b>lxapplets</b></a></td>
-    <td>Applets do lxpanel (LXDE) com cilindros de CPU, GPU, memória, disco e rede</td>
-  </tr>
-  <tr>
-    <td>🏆 <a href="https://github.com/1155dosilicon/speedconquest"><b>speedconquest</b></a></td>
-    <td>Conquistas offline estilo PS5 para Need for Speed Underground 2 no Wine</td>
-  </tr>
-  <tr>
-    <td>💾 <a href="https://github.com/1155dosilicon/radeon-e9173"><b>radeon-e9173</b></a> · <a href="https://github.com/1155dosilicon/gtx550ti-4gb-vbios"><b>gtx550ti-4gb-vbios</b></a></td>
-    <td>VBIOS de placas de vídeo: Radeon E9173 com overclock e GTX 550 Ti 4 GB com UEFI GOP</td>
+    <td>💾 <a href="https://github.com/1155dosilicon/mod-bios"><b>mod-bios</b></a></td>
+    <td>VBIOS de placas de vídeo: GTX 550 Ti 4 GB com UEFI GOP e Radeon E9173 (original, overclock e curva de ventoinha)</td>
   </tr>
   <tr>
     <td>🔬 <a href="https://1155dosilicon.github.io/llm-imprensa.html"><b>llm-imprensa-2026</b></a></td>
