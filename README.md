@@ -3,7 +3,7 @@
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=00FF88&center=true&vCenter=true&width=640&lines=Agentes+de+IA+com+subagentes+e+MCP;Toolchain+offline+para+agentes+no+Windows;Ferramentas+Linux+nativas+no+Windows;Monitores+de+sistema+leves+em+Rust+e+C;Tudo+local%2C+sem+servidor+e+sem+conta" alt="Agentes de IA, toolchain offline, ferramentas de terminal e monitores de sistema" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=00FF88&center=true&vCenter=true&width=640&lines=Agentes+de+IA+com+subagentes+e+MCP;Toolchain+offline+para+agentes+no+Windows;Launcher+nativo+com+indexador+NTFS+no+Windows;Monitores+de+sistema+leves+em+Rust+e+C;Tudo+local%2C+sem+servidor+e+sem+conta" alt="Agentes de IA, toolchain offline, launcher NTFS e monitores de sistema" />
 
   <p>
     <a href="https://1155dosilicon.github.io/"><img src="https://img.shields.io/badge/PORTAL-1155dosilicon.github.io-00ff88?style=for-the-badge&logo=googlechrome&logoColor=07110d&labelColor=0d1117" alt="Portal" /></a>
@@ -45,15 +45,14 @@
 <h3 align="center">🤖 Para agentes de IA</h3>
 <p align="center"><sub>O que um agente precisa para programar no Windows, sem internet e sem admin</sub></p>
 <p align="center">
-  <a href="https://github.com/1155dosilicon/anvil-ai"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=anvil-ai" alt="anvil-ai" /></a>
-  <a href="https://github.com/1155dosilicon/posixbox"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=posixbox" alt="posixbox" /></a>
+  <a href="https://github.com/1155dosilicon/anvil-ai"><img width="56%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=anvil-ai" alt="anvil-ai" /></a>
 </p>
 
 <h3 align="center">🖥️ Terminal e desktop</h3>
-<p align="center"><sub>Programas leves e portáteis, sem instalador nem runtime</sub></p>
+<p align="center"><sub>Programas leves em executável único, sem runtime nem dependências</sub></p>
 <p align="center">
+  <a href="https://github.com/1155dosilicon/winfind"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=winfind" alt="winfind" /></a>
   <a href="https://1155dosilicon.github.io/aerotop/"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=aerotop" alt="aerotop" /></a>
-  <a href="https://github.com/1155dosilicon/markiidown"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=markiidown" alt="markiidown" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/1155dosilicon/roleta"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=roleta" alt="roleta" /></a>
