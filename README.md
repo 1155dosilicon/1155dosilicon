@@ -3,7 +3,7 @@
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=00FF88&center=true&vCenter=true&width=640&lines=Agentes+de+IA+com+subagentes+e+MCP;Toolchain+offline+para+agentes+no+Windows;Launcher+nativo+com+indexador+NTFS+no+Windows;Monitores+de+sistema+leves+em+Rust+e+C;Tudo+local%2C+sem+servidor+e+sem+conta" alt="Agentes de IA, toolchain offline, launcher NTFS e monitores de sistema" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=00FF88&center=true&vCenter=true&width=640&lines=Toolchain+offline+e+MCP+para+agentes+de+IA;Anvil+no+Windows+e+Anvil+Unix+no+Linux;Launcher+nativo+com+indexador+NTFS+no+Windows;Monitores+de+sistema+leves+em+Rust+e+C;Tudo+local%2C+sem+servidor+e+sem+conta" alt="Toolchain offline, servidor MCP, launcher NTFS e monitores de sistema" />
 
   <p>
     <a href="https://1155dosilicon.github.io/"><img src="https://img.shields.io/badge/PORTAL-1155dosilicon.github.io-00ff88?style=for-the-badge&logo=googlechrome&logoColor=07110d&labelColor=0d1117" alt="Portal" /></a>
@@ -15,7 +15,7 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><h3>🤖</h3><b>Agentes de IA</b><br /><sub>Um agente para programar e o toolchain offline que agentes usam no Windows</sub></td>
+    <td align="center" width="33%"><h3>🤖</h3><b>Para agentes de IA</b><br /><sub>Toolchain offline no Windows e servidor MCP + ponte LSP no Windows e Linux</sub></td>
     <td align="center" width="33%"><h3>🖥️</h3><b>Terminal e desktop</b><br /><sub>Utilitários portáteis, cada um num executável único</sub></td>
     <td align="center" width="33%"><h3>⚡</h3><b>Desempenho</b><br /><sub>Monitores de hardware e ajustes para Windows e Linux</sub></td>
   </tr>
@@ -25,27 +25,13 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" alt="" />
 
-<h2 align="center">🌸 Em destaque: Siliconflower</h2>
-
-<div align="center">
-  <a href="https://1155dosilicon.github.io/siliconflower/"><img width="82%" src="https://1155dosilicon.github.io/siliconflower/tela-conversa.png" alt="Janela do app Siliconflower: conversas à esquerda e a caixa de mensagem com os seletores de modo e de pensamento" /></a>
-  <br /><br />
-  <b>Um agente de IA que programa com você</b>, como app de desktop ou no navegador, no Windows e no Linux.<br />
-  30 ferramentas nativas, subagentes, MCP e Git worktrees, com o modelo que você escolher.
-  <br /><br />
-  <a href="https://1155dosilicon.github.io/siliconflower/"><img src="https://img.shields.io/badge/CONHECER-página_do_projeto-00ff88?style=flat-square&labelColor=0d1117" alt="Página do projeto" /></a>
-  <a href="https://github.com/1155dosilicon/siliconflower/releases/latest"><img src="https://img.shields.io/github/v/release/1155dosilicon/siliconflower?style=flat-square&label=BAIXAR&labelColor=0d1117&color=00ff88" alt="Baixar" /></a>
-  <a href="https://github.com/1155dosilicon/siliconflower"><img src="https://img.shields.io/github/stars/1155dosilicon/siliconflower?style=flat-square&label=ESTRELAS&labelColor=0d1117&color=161b22" alt="Estrelas" /></a>
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" alt="" />
-
 <h2 align="center">🚀 Projetos</h2>
 
 <h3 align="center">🤖 Para agentes de IA</h3>
-<p align="center"><sub>O que um agente precisa para programar no Windows, sem internet e sem admin</sub></p>
+<p align="center"><sub>Toolchain offline no Windows e servidor MCP + ponte LSP para Windows e Linux/Unix</sub></p>
 <p align="center">
-  <a href="https://github.com/1155dosilicon/anvil-ai"><img width="56%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=anvil-ai" alt="anvil-ai" /></a>
+  <a href="https://github.com/1155dosilicon/anvil-ai"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=anvil-ai" alt="anvil-ai" /></a>
+  <a href="https://github.com/1155dosilicon/anvil-unix"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=anvil-unix" alt="anvil-unix" /></a>
 </p>
 
 <h3 align="center">🖥️ Terminal e desktop</h3>
