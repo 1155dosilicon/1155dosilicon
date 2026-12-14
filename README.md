@@ -1,5 +1,5 @@
 <!-- Cabeçalho -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:0a6b4a,100:0d1117&height=190&section=header&text=1155DOSILICON&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Software%20r%C3%A1pido.%20Controle%20total.&descSize=18&descAlignY=58&animation=fadeIn" alt="1155DOSILICON: software rápido, controle total" />
+<img width="100%" src="./assets/header.svg" alt="1155DOSILICON: software rápido, controle total" />
 
 <div align="center">
 
@@ -23,7 +23,7 @@
 
 <p align="center"><i>Tudo roda local, sem servidor e sem conta. Software para quem quer <b>desempenho e controle</b> sobre a própria máquina.</i></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" alt="" />
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 <h2 align="center">🚀 Projetos</h2>
 
@@ -69,7 +69,7 @@
   </tr>
 </table>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" alt="" />
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 <h2 align="center">🛠️ Stack</h2>
 
@@ -87,4 +87,4 @@
 </div>
 
 <!-- Rodapé -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a6b4a,100:00ff88&height=110&section=footer&text=Feito%20no%20Brasil%20%F0%9F%87%A7%F0%9F%87%B7&fontSize=20&fontColor=ffffff&fontAlignY=68" alt="Feito no Brasil" />
+<img width="100%" src="./assets/footer.svg" alt="Feito no Brasil" />
