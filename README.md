@@ -38,13 +38,14 @@
 <p align="center"><sub>Programas leves em executável único, sem runtime nem dependências</sub></p>
 <p align="center">
   <a href="https://github.com/1155dosilicon/winfind"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=winfind" alt="winfind" /></a>
+  <a href="https://github.com/1155dosilicon/wintask"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=wintask" alt="wintask" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/1155dosilicon/winshot"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=winshot" alt="winshot" /></a>
-</p>
-<p align="center">
   <a href="https://1155dosilicon.github.io/aerotop/"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=aerotop" alt="aerotop" /></a>
-  <a href="https://github.com/1155dosilicon/roleta"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=roleta" alt="roleta" /></a>
 </p>
 <p align="center">
+  <a href="https://github.com/1155dosilicon/roleta"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=roleta" alt="roleta" /></a>
   <a href="https://github.com/1155dosilicon/recorta"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=recorta" alt="recorta" /></a>
 </p>
 
@@ -73,9 +74,9 @@
 <h2 align="center">🛠️ Stack</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,c,ts,js,bun,nodejs,electron,py,powershell,bash&theme=dark&perline=10" alt="Linguagens e runtimes" />
+  <img src="https://skillicons.dev/icons?i=rust,c,cpp,py,powershell,bash,html,css&theme=dark&perline=8" alt="Linguagens" />
   <br />
-  <img src="https://skillicons.dev/icons?i=cmake,html,css,linux,arch,ubuntu,windows,git,github,vscode&theme=dark&perline=10" alt="Sistemas e ferramentas" />
+  <img src="https://skillicons.dev/icons?i=cmake,linux,arch,ubuntu,windows,git,github,vscode&theme=dark&perline=8" alt="Sistemas e ferramentas" />
 </div>
 
 <h2 align="center">📊 Números</h2>
