@@ -3,10 +3,11 @@
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=00FF88&center=true&vCenter=true&width=640&lines=Toolchain+offline+e+MCP+para+agentes+de+IA;Anvil+no+Windows+e+Anvil+Unix+no+Linux;Launcher+nativo+com+indexador+NTFS+no+Windows;Monitores+de+sistema+leves+em+Rust+e+C;Tudo+local%2C+sem+servidor+e+sem+conta" alt="Toolchain offline, servidor MCP, launcher NTFS e monitores de sistema" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=00FF88&center=true&vCenter=true&width=680&lines=Siliconflower%3A+agente+de+IA+no+terminal+em+Rust;Anvil+Win%2C+Anvil+Unix+e+Anvil+Zig+para+agentes;Launcher+nativo+com+indexador+NTFS+no+Windows;Monitores+de+sistema+leves+em+Rust+e+C;Tudo+local%2C+sem+servidor+e+sem+conta" alt="Siliconflower, Anvil Win/Unix/Zig, launcher NTFS e monitores de sistema" />
 
   <p>
     <a href="https://1155dosilicon.github.io/"><img src="https://img.shields.io/badge/PORTAL-1155dosilicon.github.io-00ff88?style=for-the-badge&logo=googlechrome&logoColor=07110d&labelColor=0d1117" alt="Portal" /></a>
+    <a href="https://1155dosilicon.github.io/siliconflower/"><img src="https://img.shields.io/badge/SILICONFLOWER-subsite-e07b5a?style=for-the-badge&logo=gnometerminal&logoColor=white&labelColor=0d1117" alt="Siliconflower" /></a>
     <a href="https://youtube.com/@1155doSilicon"><img src="https://img.shields.io/badge/YOUTUBE-@1155doSilicon-ff0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube" /></a>
     <a href="https://github.com/1155dosilicon?tab=followers"><img src="https://img.shields.io/github/followers/1155dosilicon?style=for-the-badge&logo=github&logoColor=white&label=SEGUIDORES&labelColor=0d1117&color=161b22" alt="Seguidores" /></a>
   </p>
@@ -15,9 +16,9 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><h3>🤖</h3><b>Para agentes de IA</b><br /><sub>Toolchain offline no Windows e servidor MCP + ponte LSP no Windows e Linux</sub></td>
-    <td align="center" width="33%"><h3>🖥️</h3><b>Terminal e desktop</b><br /><sub>Utilitários portáteis, cada um num executável único</sub></td>
-    <td align="center" width="33%"><h3>⚡</h3><b>Desempenho</b><br /><sub>Monitores de hardware e ajustes para Windows e Linux</sub></td>
+    <td align="center" width="33%"><h3>🤖</h3><b>Para agentes de IA</b><br /><sub>Agente CLI em Rust (Siliconflower), toolchains offline e servidores MCP/LSP (Windows, Linux e Zig)</sub></td>
+    <td align="center" width="33%"><h3>🖥️</h3><b>Terminal e desktop</b><br /><sub>Utilitários portáteis, cada um num executável único sem runtime</sub></td>
+    <td align="center" width="33%"><h3>⚡</h3><b>Desempenho</b><br /><sub>Monitores de hardware e ajustes leves para Windows e Linux</sub></td>
   </tr>
 </table>
 
@@ -28,10 +29,14 @@
 <h2 align="center">🚀 Projetos</h2>
 
 <h3 align="center">🤖 Para agentes de IA</h3>
-<p align="center"><sub>Toolchain offline no Windows e servidor MCP + ponte LSP para Windows e Linux/Unix</sub></p>
+<p align="center"><sub>Agente de IA no terminal, toolchain offline e servidores MCP/LSP para Windows, Linux e Zig</sub></p>
 <p align="center">
-  <a href="https://github.com/1155dosilicon/anvil-ai"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=anvil-ai" alt="anvil-ai" /></a>
+  <a href="https://1155dosilicon.github.io/siliconflower/"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=e07b5a&icon_color=e07b5a&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=siliconflower" alt="siliconflower" /></a>
+  <a href="https://1155dosilicon.github.io/anvil.html"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=anvil-win" alt="anvil-win" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/1155dosilicon/anvil-unix"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=anvil-unix" alt="anvil-unix" /></a>
+  <a href="https://github.com/1155dosilicon/anvil-zig"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=f7a41d&icon_color=f7a41d&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=anvil-zig" alt="anvil-zig" /></a>
 </p>
 
 <h3 align="center">🖥️ Terminal e desktop</h3>
@@ -74,9 +79,9 @@
 <h2 align="center">🛠️ Stack</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,c,cpp,py,powershell,bash,html,css&theme=dark&perline=8" alt="Linguagens" />
+  <img src="https://skillicons.dev/icons?i=rust,zig,c,cpp,ts,bun,py,powershell&theme=dark&perline=8" alt="Linguagens e runtimes" />
   <br />
-  <img src="https://skillicons.dev/icons?i=cmake,linux,arch,ubuntu,windows,git,github,vscode&theme=dark&perline=8" alt="Sistemas e ferramentas" />
+  <img src="https://skillicons.dev/icons?i=bash,cmake,linux,arch,ubuntu,windows,git,github&theme=dark&perline=8" alt="Sistemas e ferramentas" />
 </div>
 
 <h2 align="center">📊 Números</h2>
