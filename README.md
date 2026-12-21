@@ -3,7 +3,7 @@
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=00FF88&center=true&vCenter=true&width=680&lines=Siliconflower%3A+agente+de+IA+no+terminal+em+Rust;Anvil+Win%2C+Anvil+Unix+e+Anvil+Zig+para+agentes;Launcher+nativo+com+indexador+NTFS+no+Windows;Monitores+de+sistema+leves+em+Rust+e+C;Tudo+local%2C+sem+servidor+e+sem+conta" alt="Siliconflower, Anvil Win/Unix/Zig, launcher NTFS e monitores de sistema" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=00FF88&center=true&vCenter=true&width=680&lines=Siliconflower%3A+agente+de+IA+no+terminal+em+Rust;Anvil+Win%2C+Anvil+Unix+e+Anvil+Zig+para+agentes;Launcher+nativo+com+indexador+NTFS+no+Windows;Monitores+de+sistema+leves+em+Rust+e+C;Abyss+Deck%3A+roguelike+de+cartas+100%25+offline;Tudo+local%2C+sem+servidor+e+sem+conta" alt="Siliconflower, Anvil Win/Unix/Zig, launcher NTFS, monitores de sistema e Abyss Deck" />
 
   <p>
     <a href="https://1155dosilicon.github.io/"><img src="https://img.shields.io/badge/PORTAL-1155dosilicon.github.io-00ff88?style=for-the-badge&logo=googlechrome&logoColor=07110d&labelColor=0d1117" alt="Portal" /></a>
@@ -59,6 +59,12 @@
 <p align="center">
   <a href="https://github.com/1155dosilicon/windows-extensions"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=windows-extensions" alt="windows-extensions" /></a>
   <a href="https://github.com/1155dosilicon/otimizador-windows"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=otimizador-windows" alt="otimizador-windows" /></a>
+</p>
+
+<h3 align="center">🎮 Jogos</h3>
+<p align="center"><sub>Roguelike de cartas 100% offline para Windows e Linux</sub></p>
+<p align="center">
+  <a href="https://github.com/1155dosilicon/abyss-deck"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=1155dosilicon&theme=tokyonight&title_color=e11d48&icon_color=e11d48&text_color=c9d1d9&bg_color=0d1117&hide_border=true&description_lines_count=2&repo=abyss-deck" alt="abyss-deck" /></a>
 </p>
 
 <h3 align="center">📦 Mais projetos</h3>
