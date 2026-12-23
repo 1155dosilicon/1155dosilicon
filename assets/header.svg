@@ -1,53 +1,6 @@
-<svg width="854" height="190" viewBox="0 0 854 190" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    .text {
-      font-size: 58px;
-      font-weight: 700;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
-      animation: fadeIn 1.2s ease-in-out forwards;
-    }
-    .desc {
-      font-size: 18px;
-      font-weight: 500;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
-      animation: fadeIn 1.2s ease-in-out forwards;
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-  </style>
-  <defs>
-    <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00ff88" />
-      <stop offset="50%" stop-color="#0a6b4a" />
-      <stop offset="100%" stop-color="#0d1117" />
-    </linearGradient>
-  </defs>
-  <g>
-    <path d="M0 0L 0 110Q 213.5 150 427 120T 854 145L 854 0 Z" fill="url(#linear)" opacity="0.4">
-      <animate
-        attributeName="d"
-        dur="20s"
-        repeatCount="indefinite"
-        keyTimes="0;0.333;0.667;1"
-        calcMode="spline"
-        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-        begin="0s"
-        values="M0 0L 0 110Q 213.5 150 427 120T 854 145L 854 0 Z;M0 0L 0 135Q 213.5 150 427 130T 854 120L 854 0 Z;M0 0L 0 155Q 213.5 125 427 155T 854 120L 854 0 Z;M0 0L 0 110Q 213.5 150 427 120T 854 145L 854 0 Z" />
-    </path>
-    <path d="M0 0L 0 125Q 213.5 170 427 140T 854 150L 854 0 Z" fill="url(#linear)" opacity="0.4">
-      <animate
-        attributeName="d"
-        dur="20s"
-        repeatCount="indefinite"
-        keyTimes="0;0.333;0.667;1"
-        calcMode="spline"
-        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-        begin="-10s"
-        values="M0 0L 0 125Q 213.5 170 427 140T 854 150L 854 0 Z;M0 0L 0 140Q 213.5 110 427 110T 854 130L 854 0 Z;M0 0L 0 135Q 213.5 115 427 140T 854 155L 854 0 Z;M0 0L 0 125Q 213.5 170 427 140T 854 150L 854 0 Z" />
-    </path>
-  </g>
-  <text text-anchor="middle" dominant-baseline="middle" x="50%" y="36%" class="text" fill="#ffffff">1155DOSILICON</text>
-  <text text-anchor="middle" dominant-baseline="middle" x="50%" y="58%" class="desc" fill="#ffffff">Software rápido. Controle total.</text>
+<svg width="854" height="220" viewBox="0 0 854 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1155DOSILICON: software rápido, controle total">
+  <rect x=".5" y=".5" width="853" height="219" rx="14" fill="#faf9f5" stroke="#dedbd0"/>
+  <text x="48" y="58" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing=".4" fill="#141413">1155DO<tspan fill="#4f6546">SILICON</tspan></text>
+  <text x="46" y="122" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="46" letter-spacing="-.8" fill="#141413">Software rápido. <tspan fill="#4f6546">Controle total.</tspan></text>
+  <text x="48" y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5e5d59">Ferramentas para agentes de IA e utilitários open source para Windows e Linux</text>
 </svg>
